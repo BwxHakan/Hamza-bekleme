@@ -1,0 +1,2 @@
+# Hamza-bekleme
+Hadi
