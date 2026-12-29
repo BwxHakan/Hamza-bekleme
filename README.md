@@ -1,6 +1,5 @@
 # NERDESİN YAVŞAK
-Hadi
-<!doctype html>
+Hadisene İT
 <html lang="tr">
 <head>
   <meta charset="utf-8" />
